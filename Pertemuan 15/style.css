@@ -1,0 +1,133 @@
+body {
+    background: linear-gradient(0deg, #ffde70 10%, #fff8a8 )
+}
+nav {
+    background-color: rgb(255, 212, 111);
+    color: #4ddbf4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+nav ul li a {
+    color: #a82424;
+    font-size: 30px;
+}
+.layanan {
+    text-align: center;
+}
+.judul {
+    margin-top: 50px;
+    border: 5px solid #ffffff;
+    border-radius: 15%;
+    padding: 20px;
+    background:  linear-gradient(1800deg, hsl(0, 45%, 35%) 20%, lch(81.1% 41.13 316.17) 20%);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    width: 700px;
+}
+.kontak {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+a {
+    display: inline-block; 
+    text-decoration: none;
+    color:  chocolate;
+    font-size: 20px;
+    transition: transform 0.3s ease; 
+  }
+
+  a:hover {
+    transform: scale(1.2);
+  }
+
+  a:hover {
+    color: rgb(112, 6, 6);
+  }
+
+.animasi {
+    background-color: #2cd5cd;
+    margin-top: 70px ;
+    border: 5px solid #f8f6d1;
+    border-radius: 30px;
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+  .gambar {
+    background-color: #dc51e9;
+    margin-top: 10px;
+    border: 5px solid #f8f6d1;
+    border-radius: 30px;
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 45px;
+}
+.la {
+    text-align: center;
+}
+.far {
+    background: #df4949;
+    border-radius: 12px;
+    box-shadow:  2px 4px;
+}
+.al {
+    background: #f0bb6c;
+    border-radius: 12px;
+    box-shadow:  2px 4px;
+}
+.rad {
+    background: #6c89f0;
+    border-radius: 12px;
+    box-shadow:  2px 4px;
+}
+.sun {
+    background: #9d71d4;
+    border-radius: 12px;
+    box-shadow:  2px 4px;
+}
+.peran {
+    text-align: left;
+    margin-left: 200px;
+    color: aliceblue;
+}
+.profil {
+    display: grid;
+    grid-template-columns: 400px 400px 400px;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+img {
+    height: 250px;
+    border-radius: 10px;
+    margin: 5px;
+}
+video {
+    height: 200px;
+    border-radius: 10px;
+    margin: 5px;
+}
+.kk {
+    background-color: white;
+    color: black;
+    border-radius: 15px;
+    padding: 5px;
+    width: 500px;
+    margin-left: 350px;
+    margin-right: 350px;
+}

@@ -1,0 +1,11 @@
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: 30px auto;
+}
+th, td {
+    border: 2px solid #3f1e5e;
+    padding: 20px;
+    color: #633e69;
+    background-color: rgb(250, 240, 253);
+}

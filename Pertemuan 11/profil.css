@@ -1,0 +1,67 @@
+body {
+    font-family: Inter, Arial, sans-serif;
+    background:  linear-gradient(45deg, #c0a6ed 45%, hwb(52 79% 0%) 55%);
+    padding: 40px;
+}
+
+header {
+    color: #e3fff6;
+    background-color: #4ee5b3;
+    height: 75px;
+}
+
+.container {
+    background: #d3bcfc;
+    border-radius: 12px;
+    padding: 1px;
+    max-width: 435px;
+    margin: auto;
+    box-shadow:  2px 4px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 12px;
+    box-shadow: 2px 4px hsl(267, 50%, 47%)
+}
+
+.avatar img
+
+#nama {
+    font-size: 22px;
+    margin: 12px 0 6px;
+    color: #280e60;
+}
+
+.kelas {
+    color: rgb(78, 59, 98);
+    margin: 0 0 12px;
+}
+
+.fill {
+    display: inline-block;
+    background: fixed;
+}
+
+nav {
+    background-color: rgb(237, 14, 88);
+    color: #4ddbf4;
+    display: flex;
+    justify-content: center;
+    padding: 0px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1px;
+}
+nav ul li a {
+    color: #ecc814;
+    text-decoration: dotted;
+    font-size: 20px;
+    transition: color 0.3s;
+    text-align: center;
+}
